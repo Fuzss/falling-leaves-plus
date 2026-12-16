@@ -1,10 +1,10 @@
 {
-    "minecraft": "26.3",
+    "minecraft": "26.4",
     "mod": {
         "id": "fallingleavesplus",
         "group": "fuzs.fallingleavesplus",
         "name": "Falling Leaves Plus",
-        "version": "26.3.2",
+        "version": "26.4.0",
         "authors": [
             "Fuzs"
         ],
