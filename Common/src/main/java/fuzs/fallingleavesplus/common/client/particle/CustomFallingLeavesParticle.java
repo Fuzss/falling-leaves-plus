@@ -9,7 +9,6 @@ import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.particle.FallingLeavesParticle;
 import net.minecraft.client.renderer.state.level.QuadParticleRenderState;
 import net.minecraft.client.renderer.texture.TextureAtlasSprite;
-import net.minecraft.util.Mth;
 import net.minecraft.world.phys.Vec3;
 
 import java.util.List;
@@ -115,7 +114,7 @@ public class CustomFallingLeavesParticle extends FallingLeavesParticle {
     }
 
     private float getNormalizedAge() {
-        return Mth.clamp(this.age / (float) this.lifetime, 0.0F, 1.0F);
+        return Math.clamp(this.age / (float) this.lifetime, 0.0F, 1.0F);
     }
 
     @Override

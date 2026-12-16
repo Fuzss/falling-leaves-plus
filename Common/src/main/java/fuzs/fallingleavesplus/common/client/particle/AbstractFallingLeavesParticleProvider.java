@@ -12,6 +12,7 @@ import net.minecraft.client.particle.ParticleProvider;
 import net.minecraft.client.particle.SpriteSet;
 import net.minecraft.client.renderer.texture.TextureAtlas;
 import net.minecraft.client.renderer.texture.TextureAtlasSprite;
+import net.minecraft.data.AtlasIds;
 import net.minecraft.util.ARGB;
 import net.minecraft.util.RandomSource;
 import net.minecraft.util.Unit;
@@ -49,7 +50,7 @@ public abstract class AbstractFallingLeavesParticleProvider<T> implements Partic
     protected abstract void setQuadSize(CustomFallingLeavesParticle particle, T particleTexture);
 
     public static TextureAtlas getParticleTextureAtlas() {
-        return (TextureAtlas) Minecraft.getInstance().getTextureManager().getTexture(TextureAtlas.LOCATION_PARTICLES);
+        return Minecraft.getInstance().getAtlasManager().getAtlasOrThrow(AtlasIds.PARTICLES);
     }
 
     public static class LeavesProvider extends AbstractFallingLeavesParticleProvider<ParticleTexture> {

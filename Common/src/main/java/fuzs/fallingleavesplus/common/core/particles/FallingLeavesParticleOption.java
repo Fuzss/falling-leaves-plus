@@ -30,7 +30,7 @@ public record FallingLeavesParticleOption(ParticleType<FallingLeavesParticleOpti
     }
 
     public static StreamCodec<? super RegistryFriendlyByteBuf, FallingLeavesParticleOption> streamCodec(ParticleType<FallingLeavesParticleOption> particleType) {
-        return StreamCodec.composite(ByteBufCodecs.idMapper(Block.BLOCK_STATE_REGISTRY),
+        return StreamCodec.composite(Block.BLOCK_STATE_REGISTRY_STREAM_CODEC,
                 FallingLeavesParticleOption::blockState,
                 ByteBufCodecs.INT,
                 FallingLeavesParticleOption::tintColor,
